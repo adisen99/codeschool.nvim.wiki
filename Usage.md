@@ -12,4 +12,4 @@ vim.o.background = "dark" -- setting dark mode
 vim.o.background = "light" -- setting light mode
 ```
 
-You can also set contrast using the settings mentioned in the ![README](https://github.com/adisen99/codeschool.nvim/blob/master/README.md)
+You can also set contrast using the settings mentioned in the [README](https://github.com/adisen99/codeschool.nvim/blob/master/README.md)
