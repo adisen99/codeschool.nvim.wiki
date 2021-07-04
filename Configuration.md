@@ -74,6 +74,10 @@ default: `0`
 Inverts indent guides. Could be nice paired with `set list` so it would highlight only tab symbols instead of it's background.
 default: `0`
 
+### vim.g.codeschool_tabline_sel
+Choose TabLineSel highlight color. Default color is set to green.
+default: `nil`
+
 ### vim.g.codeschool_invert_tabline
 Inverts tabline highlights, providing distinguishable tabline-fill.
 default: `0`
