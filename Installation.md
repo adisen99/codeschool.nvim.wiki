@@ -19,4 +19,4 @@ Using `packer`
 use {"adisen99/codeschool.nvim", requires = {"rktjmp/lush.nvim"}}
 ```
 
-Refer [Usage page](https://github.com/adisen99/codeschool/wiki/Usage) on dark and light themes switching and cursor inversions.
+Refer [Usage page](https://github.com/adisen99/codeschool.nvim/wiki/Usage) on dark and light themes switching and cursor inversions.
